@@ -1,0 +1,48 @@
+{
+  "data_version": 4.0,
+  "system_status": "fully_autonomous",
+  "engine_configs": {
+    "sync_interval_minutes": 30,
+    "max_results_per_query": 50,
+    "region_code": "BD",
+    "content_safety_filter": "high"
+  },
+  "auto_synchronization": {
+    "home_engine": {
+      "trending": "https://www.youtube.com/feed/trending",
+      "live_now": "search?part=snippet&eventType=live&type=video&q=bangla+news+live",
+      "new_releases": "search?part=snippet&order=date&q=bangla+natok+new+full+movie"
+    }
+  },
+  "infinite_categories": [
+    {
+      "category": "সবকিছু (Everything)",
+      "dynamic_query": "trending",
+      "layout": "youtube_home_style"
+    },
+    {
+      "category": "ইসলামিক জীবন (Waz)",
+      "dynamic_query": "waz mahfil 2024 2025 new",
+      "layout": "grid_compact"
+    },
+    {
+      "category": "সিনেমা ও নাটক (Cinema)",
+      "dynamic_query": "full bangla movie 4k | new natok full",
+      "layout": "big_poster_card"
+    },
+    {
+      "category": "ছোটদের জগত (Kids)",
+      "dynamic_query": "cartoon for kids bangla english",
+      "layout": "round_avatar"
+    },
+    {
+      "category": "খেলাধুলা ও খবর (Sports & News)",
+      "dynamic_query": "cricket highlights | live news bangladesh",
+      "layout": "news_list"
+    }
+  ],
+  "search_engine": {
+    "placeholder": "ইউটিউবের কোটি কোটি ভিডিওর মধ্যে খুঁজুন...",
+    "trending_tags": ["New Natok", "Azhari Waz", "Live Cricket", "Full Movie", "Song"]
+  }
+}
